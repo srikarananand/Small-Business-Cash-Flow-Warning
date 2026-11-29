@@ -1,0 +1,6 @@
+# 105 MB; rebuilt by notebooks/01_synthetic_business_data.ipynb (fixed seed)
+data/smb_transactions_200k.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store

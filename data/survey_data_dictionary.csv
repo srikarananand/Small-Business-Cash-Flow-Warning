@@ -1,0 +1,22 @@
+column_name,data_type,allowed_values,description
+respondent_id,int,1 - N_RESPONSES,Unique identifier for each synthetic respondent.
+q1_device,string,"Smartphone, Tablet, Laptop/PC",Primary device used to manage business finances.
+q2_ease_apps,int (Likert 1-5),"1=Very difficult, 5=Very easy",Perceived ease of reading & navigating current banking/finance apps.
+q3_interface_style,string,"Text with labels, Icons + labels, Visuals/charts, Audio explanations, Mix of these",Preferred interface style for understanding financial information.
+q4a_text_size_importance,int (Likert 1-5),"1=Not important, 5=Extremely important","Importance of having larger, readable text in the app."
+q4b_contrast_importance,int (Likert 1-5),"1=Not important, 5=Extremely important",Importance of high color contrast or dark mode for readability.
+q4c_layout_importance,int (Likert 1-5),"1=Not important, 5=Extremely important","Importance of a simple, uncluttered layout."
+q5_confusing_terms,string,"Never, Sometimes, Often, Very often","How often financial terms (cash flow, receivables, etc.) feel confusing."
+q6_pref_plain_language,bool,"True, False",Respondent prefers plain-language definitions to explain complex screens.
+q6_pref_visuals,bool,"True, False",Respondent prefers simple visuals/charts to explain complex information.
+q6_pref_audio,bool,"True, False",Respondent prefers audio/voice explanations.
+q6_pref_walkthrough,bool,"True, False",Respondent prefers quick walkthroughs or tutorials for new screens.
+q6_pref_all,bool,"True, False","Respondent effectively prefers all explanation formats (plain, visual, audio, walkthrough)."
+q7_ai_comfort,int (Likert 1-5),"1=Not comfortable at all, 5=Very comfortable",Comfort level with using AI features in a banking app.
+q8_feat_cashflow_pred,bool,"True, False",Respondent is interested in AI-based cash-flow prediction (7–30 days).
+q8_feat_early_warning,bool,"True, False",Respondent is interested in early warnings about potential low cash.
+q8_feat_what_if,bool,"True, False",Respondent is interested in 'what-if' scenario simulations.
+q8_feat_explanations,bool,"True, False",Respondent is interested in AI explanations of unusual activity or cash changes.
+q8_feat_chatbot,bool,"True, False",Respondent is interested in an AI chatbot for simple Q&A.
+q9_explanation_importance,int (Likert 1-5),"1=Not important, 5=Extremely important",Importance of the AI explaining why it makes specific predictions or suggestions.
+q10_trust_text,string,Free text (short canned response in synthetic data),Respondent’s main reason or condition for trusting and consistently using the app.

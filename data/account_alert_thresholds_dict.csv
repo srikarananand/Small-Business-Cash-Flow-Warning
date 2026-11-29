@@ -1,0 +1,18 @@
+column_name,data_type,description,example_value
+threshold_safety,float64,"Fixed minimum cash safety buffer used in the alert rule (e.g., 5,000 USD).",5000.0
+threshold_percentile,float64,Percentile-based floor of historical end-of-day balances for the account (here the 25th percentile or min if too few points).,2095636.47
+threshold_mu_minus_k_sigma,float64,Volatility-aware floor: mean end-of-day balance minus k times its standard deviation (k set by SIGMA_MULTIPLIER).,1692679.42
+threshold_doc,float64,"Days-of-cash floor: average daily cash outflow (positive magnitude) multiplied by DOC_COVERAGE_DAYS (e.g., 7 days).",631964.06
+threshold_final,float64,"Final alert threshold per account, equal to the maximum of safety, percentile, mu-minus-sigma, days-of-cash, and zero; may be raised by the guardrail step.",2095636.47
+eod_mean_all,float64,Mean of historical end-of-day balances for this account across the full history.,2324664.34
+eod_std_all,float64,Standard deviation of historical end-of-day balances for this account.,631984.92
+avg_daily_outflow_all,float64,Average daily outflow (positive magnitude) on days where the account had a net negative flow.,90280.58
+account_id,object,Unique identifier for the account (1:1 with business in this synthetic dataset).,ACCT000010
+business_type,object,"High-level category of the small business (e.g., Retail, Professional Services).",Professional Services
+region,object,"Geographic region of the business (e.g., Midwest, Northeast, South).",Northeast
+state,object,US state or territory for the business (two-letter code where applicable).,NY
+annual_revenue_usd,float64,Annual revenue of the business in US dollars used for anchoring cash flows.,4767237.07
+last_eod_date,object,Calendar date of the most recent end-of-day balance observed for this account.,2025-10-22
+last_eod_balance,float64,End-of-day balance on last_eod_date used for current alert comparison.,1467103.26
+alert,bool,Boolean flag indicating whether last_eod_balance is below threshold_final (True = at risk).,True
+gap_to_threshold,float64,Difference between last_eod_balance and threshold_final (negative values indicate a shortfall vs. threshold).,-628533.21

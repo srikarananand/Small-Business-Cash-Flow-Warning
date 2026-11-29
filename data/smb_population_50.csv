@@ -1,0 +1,51 @@
+business_id,business_name,business_type,naics2_hint,mcc_hint,region,state,employees,annual_revenue_usd,founded_date,acct_checking,acct_savings,acct_card_merchant,acct_loan,account_id,account_currency,starting_balance,net_margin_ratio
+BIZ000001,Cedar Studios,Retail Store,44-45,5999,West,NV,89,7692479.35,2010-06-11,True,True,True,False,ACCT000001,USD,53855.61,0.1261
+BIZ000002,Silver Cafe,Personal Services,81,7297,Northeast,ME,15,2050335.08,2018-02-19,True,True,False,False,ACCT000002,USD,38845.53,0.0909
+BIZ000003,North Collective,Professional Services,54,8911,South,FL,10,61197.77,2013-11-29,True,True,False,False,ACCT000003,USD,22949.29,0.0917
+BIZ000004,Nimble Services,Retail Store,44-45,5331,Northeast,NY,8,142407.96,2023-05-20,True,False,False,False,ACCT000004,USD,8800.5,0.0455
+BIZ000005,Pioneer Bistro,Restaurant / Café,72,5812,South,AR,13,160779.86,2015-07-25,True,False,True,False,ACCT000005,USD,10183.46,0.0799
+BIZ000006,Pioneer Logistics,Wholesale / Distributor,42,5045,Northeast,NJ,5,1574512.06,2008-10-20,True,False,False,True,ACCT000006,USD,73117.52,0.037
+BIZ000007,Golden Bistro,Retail Store,44-45,5331,West,CA,11,145062.84,2000-02-06,True,False,False,False,ACCT000007,USD,33844.37,0.0443
+BIZ000008,River Salon,Professional Services,54,8111,West,AZ,2,4756445.41,1996-04-02,True,True,False,False,ACCT000008,USD,39424.9,0.1055
+BIZ000009,River Goods,Retail Store,44-45,5651,South,OK,5,2710819.33,2013-06-26,True,False,True,False,ACCT000009,USD,46391.89,0.0455
+BIZ000010,Silver Logistics,Professional Services,54,8911,Northeast,NY,38,4767237.07,1998-12-13,True,True,True,False,ACCT000010,USD,41732.41,0.0507
+BIZ000011,Golden Studios,Retail Store,44-45,5814,West,CO,7,4900558.72,2003-06-15,True,False,True,False,ACCT000011,USD,59588.79,0.1475
+BIZ000012,Crescent Studios,E-commerce / Online Sellers,44-45,5999,West,ID,1,3198856.48,2000-01-29,True,False,True,True,ACCT000012,USD,58440.54,0.1297
+BIZ000013,North Realty,Personal Services,81,7230,Northeast,CT,94,772521.93,2008-02-28,True,True,False,False,ACCT000013,USD,14182.71,0.0914
+BIZ000014,Golden Consulting,Restaurant / Café,72,5814,Northeast,NJ,3,215716.35,2021-09-10,True,True,True,True,ACCT000014,USD,24586.81,0.0916
+BIZ000015,River Realty,Retail Store,44-45,5651,West,WY,2,52058.54,2007-11-20,True,True,True,False,ACCT000015,USD,15775.03,0.0995
+BIZ000016,Evergreen Collective,Retail Store,44-45,5999,Midwest,OH,9,237806.38,2020-07-09,True,True,True,True,ACCT000016,USD,15037.87,0.0408
+BIZ000017,Golden Cafe,Professional Services,54,8111,West,MT,4,813965.17,1996-11-25,True,False,True,False,ACCT000017,USD,49483.59,0.1087
+BIZ000018,Silver Crafts,E-commerce / Online Sellers,44-45,5969,South,MD,55,139393.07,2013-10-10,True,False,True,True,ACCT000018,USD,20815.31,0.1232
+BIZ000019,Bright Supply,Transportation & Delivery,48-49,4789,Northeast,NH,5,158449.47,2015-05-25,True,False,False,False,ACCT000019,USD,63101.8,0.0421
+BIZ000020,Cedar Garage,Professional Services,54,7399,West,MT,37,176986.51,2014-05-19,True,True,False,False,ACCT000020,USD,67168.66,0.0341
+BIZ000021,Lakeside Collective,Retail Store,44-45,5411,South,MS,4,593199.16,2022-08-05,True,True,True,False,ACCT000021,USD,24076.59,0.114
+BIZ000022,Urban Consulting,Home & Repair Services,23/81,7349,West,AK,12,28945.13,2017-07-30,True,False,True,False,ACCT000022,USD,57660.67,0.1295
+BIZ000023,Urban Cafe,Real Estate / Property Management,53,6531,Midwest,NE,15,7026338.2,1999-12-07,True,True,False,True,ACCT000023,USD,23877.67,0.1486
+BIZ000024,Summit Pharmacy,Pharmacy / Medical Supply,44-45/62,5122,South,DE,30,448619.99,2022-03-05,True,False,False,False,ACCT000024,USD,8401.69,0.132
+BIZ000025,Cedar Garage,Retail Store,44-45,5331,Northeast,CT,5,214460.81,2023-11-29,True,False,True,False,ACCT000025,USD,56027.28,0.0556
+BIZ000026,Harbor Cafe,Professional Services,54,7399,West,WA,5,4476233.55,2021-11-14,True,True,False,False,ACCT000026,USD,31815.67,0.0928
+BIZ000027,Nimble Bistro,Education & Tutoring,61,8299,Midwest,MI,1,396830.75,2009-09-08,True,False,True,False,ACCT000027,USD,73647.5,0.1178
+BIZ000028,Cedar Studios,Professional Services,54,8911,Northeast,VT,17,1035196.44,2015-10-10,True,False,False,False,ACCT000028,USD,50546.6,0.1272
+BIZ000029,Crescent Goods,E-commerce / Online Sellers,44-45,5942,Northeast,NJ,42,4490184.14,2010-09-25,True,True,True,False,ACCT000029,USD,20148.06,0.0866
+BIZ000030,Golden Realty,Retail Store,44-45,5411,West,HI,6,80053.05,2019-11-24,True,True,True,True,ACCT000030,USD,37820.78,0.0402
+BIZ000031,Cedar Solutions,Professional Services,54,8911,South,KY,21,100639.06,2009-07-16,True,False,True,False,ACCT000031,USD,12421.14,0.1164
+BIZ000032,Harbor Tutors,Real Estate / Property Management,53,6531,Midwest,NE,4,206851.78,2020-11-22,True,True,False,False,ACCT000032,USD,73883.57,0.0579
+BIZ000033,Lakeside Cafe,Professional Services,54,8111,South,GA,8,431237.12,2008-06-22,True,True,True,False,ACCT000033,USD,24663.53,0.1324
+BIZ000034,Quick Tutors,Non-profit / Community Org,81/92,8398,Northeast,NJ,8,152403.81,2012-07-20,True,False,True,False,ACCT000034,USD,22287.29,0.0989
+BIZ000035,Silver Outfitters,Professional Services,54,8911,South,WV,3,941034.31,2023-03-16,True,False,True,False,ACCT000035,USD,5019.05,0.0458
+BIZ000036,Summit Wellness,Restaurant / Café,72,5814,Midwest,SD,5,514519.91,2006-07-13,True,True,True,False,ACCT000036,USD,56799.1,0.1233
+BIZ000037,Vista Market,Restaurant / Café,72,5812,South,WV,2,4394703.9,1998-01-22,True,True,True,True,ACCT000037,USD,55501.99,0.0642
+BIZ000038,Vista Consulting,Personal Services,81,7297,Midwest,NE,22,205064.71,2011-01-07,True,True,False,False,ACCT000038,USD,48243.32,0.1066
+BIZ000039,North Tutors,Education & Tutoring,61,8249,Northeast,NY,2,54645.78,1997-04-15,True,False,True,True,ACCT000039,USD,16442.79,0.033
+BIZ000040,Evergreen Outfitters,Retail Store,44-45,5999,Northeast,MA,2,64438.89,2023-11-10,True,True,True,False,ACCT000040,USD,43838.7,0.0707
+BIZ000041,Urban Wellness,Health & Wellness,62,8043,South,OK,5,70273.97,2025-06-30,True,True,True,False,ACCT000041,USD,26521.47,0.1444
+BIZ000042,Bright Cafe,Professional Services,54,8111,South,TN,6,1516293.6,2006-09-07,True,True,True,False,ACCT000042,USD,73480.43,0.1411
+BIZ000043,Lakeside Wellness,Wholesale / Distributor,42,5045,West,ID,3,2502890.8,1998-08-09,True,True,False,False,ACCT000043,USD,59566.43,0.0618
+BIZ000044,Quick Studios,Professional Services,54,8111,South,AR,6,187431.73,2001-12-24,True,True,True,False,ACCT000044,USD,7565.93,0.0689
+BIZ000045,Golden Works,E-commerce / Online Sellers,44-45,5969,Midwest,ND,5,919362.36,1997-04-10,True,False,True,False,ACCT000045,USD,14137.93,0.0472
+BIZ000046,Crescent Collective,Retail Store,44-45,5411,Northeast,NH,1,183552.32,2023-10-20,True,True,True,False,ACCT000046,USD,16002.48,0.0343
+BIZ000047,Urban Studios,Real Estate / Property Management,53,6513,West,WA,1,75123.46,2025-01-21,True,False,False,False,ACCT000047,USD,29578.53,0.1103
+BIZ000048,Prime Studios,Personal Services,81,7298,South,SC,1,102274.76,2011-05-14,True,True,True,False,ACCT000048,USD,6510.21,0.049
+BIZ000049,Urban Market,Manufacturing / Artisan,31-33,5965,Midwest,IA,4,177849.75,2000-12-26,True,False,True,True,ACCT000049,USD,14299.03,0.106
+BIZ000050,River Consulting,Retail Store,44-45,5331,South,AL,3,323162.45,2013-10-19,True,True,False,False,ACCT000050,USD,20354.71,0.0429

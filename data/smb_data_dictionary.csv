@@ -1,0 +1,82 @@
+dataset,column_name,dtype,description,example_value
+smb_population,account_currency,object,Currency code for the account (USD).,USD
+smb_population,account_id,object,Primary checking account identifier associated with the business.,ACCT000001
+smb_population,acct_card_merchant,bool,Flag indicating whether the business has a merchant card acquiring relationship.,True
+smb_population,acct_checking,bool,Flag indicating whether the business has a checking account.,True
+smb_population,acct_loan,bool,Flag indicating whether the business has a loan product.,False
+smb_population,acct_savings,bool,Flag indicating whether the business has a savings account.,True
+smb_population,annual_revenue_usd,float64,Estimated annual gross revenue for the business in US dollars.,7692479.35
+smb_population,business_id,object,"Synthetic unique identifier for each small business (e.g., BIZ000001).",BIZ000001
+smb_population,business_name,object,Fictional legal or marketing name of the business.,Cedar Studios
+smb_population,business_type,object,High-level business segment (for example Retail Store or Restaurant / Café).,Retail Store
+smb_population,employees,int64,"Approximate number of employees, sampled from realistic SMB employee bands.",89
+smb_population,founded_date,object,Synthetic business founding date in YYYY-MM-DD format.,2010-06-11
+smb_population,mcc_hint,int64,Representative Merchant Category Code for primary business activity.,5999
+smb_population,naics2_hint,object,Approximate 2-digit NAICS sector code or range for the business.,44-45
+smb_population,net_margin_ratio,float64,Per-business net profit margin ratio used to anchor cashflow targets.,0.1261
+smb_population,region,object,"US region where the business is located (Northeast, Midwest, South, West).",West
+smb_population,starting_balance,float64,Synthetic starting ledger balance on DATE_START for this account.,53855.61
+smb_population,state,object,US state or territory two-letter abbreviation.,NV
+smb_transactions,account_id,object,Account identifier this transaction posts to; links to population.account_id.,ACCT000001
+smb_transactions,addenda_count,float64,Number of ACH addenda records associated with the transaction.,0.0
+smb_transactions,addenda_records_json,object,JSON array of ACH addenda records with remittance information.,"[{""type"": ""PMTINFO"", ""text"": ""Inv 941917""}]"
+smb_transactions,adjustment_reason_code,object,Reason code associated with an adjustment such as R01 or CBK1.,CBK2
+smb_transactions,adjustment_type,object,"Type of downstream adjustment such as refund, reversal or chargeback.",chargeback
+smb_transactions,amount,float64,Signed transaction amount; credits positive and debits negative after rebalancing.,5844.68
+smb_transactions,amount_disputed,float64,Portion of the original transaction amount that is under dispute.,15.53
+smb_transactions,authorization_code,object,Card authorization code returned by issuer or acquirer.,RF5V07
+smb_transactions,balance_after_txn_amount,float64,Running ledger balance after applying this transaction.,59700.29
+smb_transactions,balance_after_txn_type,object,Balance type indicator for the running balance snapshot; InterimBooked in this set.,InterimBooked
+smb_transactions,bank_transaction_code_family,object,"Bank transaction family code such as PMNT, CARD, CHQK, FEE or XFER.",XFER
+smb_transactions,bank_transaction_code_subfamily,object,"Subfamily code refining the transaction family such as ICDT, POSD or CRDP.",INTR
+smb_transactions,beneficiary_address,object,Address of the beneficiary in a wire payment.,210 Oak Ave
+smb_transactions,beneficiary_name,object,Name of the beneficiary in a wire payment.,BEN-CQ1XM4
+smb_transactions,booking_datetime,object,Datetime when the transaction was booked to the ledger.,2020-01-01 00:12:54
+smb_transactions,business_id,object,Business identifier associated with the account; links to population.business_id.,BIZ000001
+smb_transactions,category_detailed,object,"More granular subcategory such as Grocery, Dining or PAYROLL.",Cash Transaction
+smb_transactions,category_primary,object,High-level behavioural category derived from MCC or payment rail.,Cash
+smb_transactions,channel,object,"Channel or context such as POS, ACH, Wire, Check, Cash, CNP or DeliveryApps.",Cash
+smb_transactions,company_entry_description,object,"ACH company entry description such as PAYROLL, VENDOR or RENT.",RENT
+smb_transactions,company_id,object,ACH originator company identifier.,C772126658
+smb_transactions,credit_debit_indicator,object,Label indicating whether the transaction is a Credit or a Debit.,Credit
+smb_transactions,currency,object,Currency code of the transaction amount (USD).,USD
+smb_transactions,dispute_id,object,Identifier for a dispute or chargeback case when present.,DSP8093519933
+smb_transactions,dispute_stage,object,"Current stage of the dispute lifecycle such as retrieval, chargeback or representment.",retrieval
+smb_transactions,final_outcome,object,"Outcome of the dispute such as merchant_won, issuer_won or settled.",settled
+smb_transactions,l2_customer_code,object,Level-2 card data; customer code for B2B or B2G transactions.,CUST-54446
+smb_transactions,l2_invoice_number,object,Level-2 card data; invoice number where provided.,INV-2760477
+smb_transactions,l2_merchant_tax_id,object,Level-2 card data; merchant tax identifier.,TX-229899790
+smb_transactions,l2_order_number,object,Level-2 card data; order number where provided.,ORD-820300
+smb_transactions,l3_line_items_json,object,"Level-3 card data; JSON array of line items such as SKU, quantity, taxes and duty.","[{""sku"": ""SKU-3239Q"", ""description"": ""Accessory"", ""quantity"": 1, ""unit_of_mea..."
+smb_transactions,location_address,object,Street address associated with the merchant or terminal.,193 Elm St
+smb_transactions,location_city,object,City associated with the transaction location.,Atlanta
+smb_transactions,location_country,object,Country code for the transaction location (US).,US
+smb_transactions,location_postal_code,float64,Postal or ZIP code associated with the transaction location.,93957.0
+smb_transactions,location_region,object,Region or state abbreviation for the transaction location.,GA
+smb_transactions,merchant_category_code,float64,Four-digit MCC representing the merchant's primary business type.,5651.0
+smb_transactions,merchant_clean_name,object,Uppercase normalised merchant name used for matching or grouping.,SUMMIT TUTORS
+smb_transactions,merchant_id,object,Synthetic merchant identifier similar to an acquiring MID.,MID4515448945
+smb_transactions,merchant_name,object,Display name of the merchant for card or POS transactions.,Summit Tutors
+smb_transactions,message_standard,object,Wire message standard such as Fedwire or ISO20022 for wire transfers.,ISO20022
+smb_transactions,narrative,object,"Human-readable description of the transaction such as sale, expense or ACH info.",Retail Store Cash sale
+smb_transactions,originator_address,object,Address of the originator in a wire payment.,187 Main St
+smb_transactions,originator_name,object,Name of the originator in a wire payment.,ORG-G4IWXR
+smb_transactions,payment_channel,object,Copy of channel field used for analytics; includes OwnerContribution etc.,Cash
+smb_transactions,payment_rail,object,"High-level payment rail such as Card, ACH, Wire, Check, Cash or Other.",Cash
+smb_transactions,pos_entry_mode,object,"POS entry mode for card, for example Chip, Magstripe, Contactless or Manual.",Contactless
+smb_transactions,reason_code,float64,Network-specific dispute reason code such as 4837 or 10.4.,10.4
+smb_transactions,remittance_information,object,Free-text remittance information for wire or ACH payments.,Invoice 003654 / PO 97735
+smb_transactions,rrn,float64,Card retrieval reference number (RRN).,852486331286.0
+smb_transactions,scheme,object,"Card network scheme such as Visa, Mastercard, AmEx or Discover where applicable.",AmEx
+smb_transactions,sec_code,object,"ACH SEC code for ACH transactions (PPD, CCD, CIE, WEB or TEL).",WEB
+smb_transactions,stan,float64,Card system trace audit number (STAN).,283289.0
+smb_transactions,status,object,Booking status of the transaction (such as Booked or Pending).,Booked
+smb_transactions,surcharge_amount,float64,Estimated surcharge or fee amount applied to the transaction.,0.0
+smb_transactions,tax_amount,float64,Estimated tax component of the transaction as an amount.,0.0
+smb_transactions,terminal_id,object,Synthetic terminal or point-of-interaction identifier for card-present transactions.,TID08426187
+smb_transactions,tip_amount,float64,Tip amount associated with the transaction; common for food and personal services.,0.0
+smb_transactions,trace_number,float64,ACH trace number used for routing and tracking.,301728020965098.0
+smb_transactions,transaction_id,object,Unique identifier for each transaction record.,TXN000294921866
+smb_transactions,transaction_reference,object,Bank or system reference for the transaction.,7QFUYQT9Z60D
+smb_transactions,value_datetime,object,Datetime when funds are considered effective or settled (value date).,2020-01-01 00:12:54
+smb_transactions,wire_reference,object,Wire reference identifier for wire transfer messages.,FWMW17UXVTWI
