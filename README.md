@@ -8,6 +8,8 @@
 
 **See the pitch deck:** [docs/explainable_ai_cash_flow_coach.pptx](docs/explainable_ai_cash_flow_coach.pptx)
 
+**Product requirements:** [docs/product-requirements.md](docs/product-requirements.md): users, user stories, alert business rules and acceptance criteria.
+
 ## The answer
 
 Yes, for the shortfalls that matter, about half the time. Most "risk days" are accounts that are already below their safe balance, and a one-line rule finds those. The real early warnings are the 156 risk days in the test year where the balance was still above the line. The XGBoost model caught 75 of them (48%) a week ahead, at a cost of 78 false alarms across 11,347 safe days, and SHAP turns each alert into a sentence the owner can read.
